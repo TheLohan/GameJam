@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://chfmmhi14w4oo"]
+
+[ext_resource type="Script" uid="uid://dlr1bhh1a4ge4" path="res://entities/enemies/Enemy.cs" id="1_paah2"]
+[ext_resource type="Texture2D" uid="uid://bpjhho4myrwy3" path="res://entities/enemies/Bitsy.webp" id="2_82qr8"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_bmlai"]
+
+[node name="CharacterBody2D" type="CharacterBody2D" unique_id=837834503]
+script = ExtResource("1_paah2")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=788377394]
+shape = SubResource("CapsuleShape2D_bmlai")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=716372487]
+position = Vector2(1.000001, 0)
+scale = Vector2(0.045304805, 0.05090907)
+texture = ExtResource("2_82qr8")

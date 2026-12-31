@@ -7,6 +7,9 @@
 radius = 4.0
 height = 18.0
 
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_bmlai"]
+size = Vector2(41, 12)
+
 [node name="Player" type="CharacterBody2D" unique_id=575685900]
 collision_layer = 2
 collision_mask = 5
@@ -21,3 +24,11 @@ vframes = 4
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=494923155]
 position = Vector2(-1, 3)
 shape = SubResource("CapsuleShape2D_sfv1e")
+
+[node name="AimPivot" type="Node2D" parent="." unique_id=963220900]
+
+[node name="SwordHitbox" type="Area2D" parent="AimPivot" unique_id=1156698479]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="AimPivot/SwordHitbox" unique_id=1979467186]
+position = Vector2(-0.5, 20)
+shape = SubResource("RectangleShape2D_bmlai")
