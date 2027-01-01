@@ -1,0 +1,38 @@
+[gd_scene format=3 uid="uid://cg0wgb13ypuo2"]
+
+[ext_resource type="Texture2D" uid="uid://ddlch0islj6mu" path="res://entities/player/Sprite-recheioA Copy.png" id="1_1xsix"]
+[ext_resource type="Texture2D" uid="uid://ceg42xb56ijrr" path="res://entities/player/Sprite-bordaA Copy.png" id="2_rftc2"]
+[ext_resource type="Script" uid="uid://xhoni8emqb" path="res://entities/player/BarraDeMana.cs" id="3_61f8s"]
+[ext_resource type="Texture2D" uid="uid://1hao5jm8bccr" path="res://entities/player/Sprite-bordaV.png" id="4_g10ll"]
+[ext_resource type="Texture2D" uid="uid://cbjghmt4jde4o" path="res://entities/player/Sprite-recheioV.png" id="5_gpiub"]
+[ext_resource type="Script" uid="uid://d3m2q02ox4wsx" path="res://entities/player/BarraDeVida.cs" id="6_amv7k"]
+
+[node name="CanvasLayer" type="CanvasLayer" unique_id=1543073120]
+
+[node name="BarraDeMana" type="TextureProgressBar" parent="." unique_id=75651064]
+texture_filter = 1
+offset_left = 33.0
+offset_top = 22.0
+offset_right = 288.89075
+offset_bottom = 86.0
+scale = Vector2(3, 3)
+max_value = 4.0
+value = 4.0
+fill_mode = 3
+texture_over = ExtResource("1_1xsix")
+texture_progress = ExtResource("2_rftc2")
+script = ExtResource("3_61f8s")
+
+[node name="BarraDeVida" type="TextureProgressBar" parent="." unique_id=1251043642]
+texture_filter = 1
+offset_left = -41.0
+offset_top = 35.0
+offset_right = 23.0
+offset_bottom = 99.0
+scale = Vector2(3, 3)
+max_value = 4.0
+value = 4.0
+fill_mode = 3
+texture_over = ExtResource("4_g10ll")
+texture_progress = ExtResource("5_gpiub")
+script = ExtResource("6_amv7k")

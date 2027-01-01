@@ -36,7 +36,7 @@ public partial class PlayerController : CharacterBody2D
 
 	private void UpdateAim(Vector2 move)
 	{
-		Vector
+		Vector;
 	}
 
 }
